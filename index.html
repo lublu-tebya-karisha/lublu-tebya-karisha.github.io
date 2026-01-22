@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>серьезный вопрос</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="heart">❤️</div>
+        <h1>каришааа</h1>
+        <p class="question">вил ю би май валентайн????</p>
+        <div class="buttons">
+            <button class="btn btn-yes" id="yesBtn">Да</button>
+            <button class="btn btn-no" id="noBtn">Нет</button>
+        </div>
+        <div class="message" id="message"></div>
+    </div>
+
+    <div class="overlay" id="textOverlay">
+        <div class="text-modal">
+            <div class="text-content">
+                <div class="celebration-emoji">😝</div>
+                <h2 class="celebration-title">кусю!!</h2>
+                <p class="celebration-text">афигеть я оч рад чо ты согласилась!(лан ето ачевидна)</p>
+                <p class="celebration-text">теперь дава выберем чо повторим 14ва числа</p>
+                <p class="celebration-text">ето будет наш первы день влюбленных вместе ура рамантика и куча пацелуев ураа</p>
+                <button class="btn btn-yes celebration-btn" id="continueBtn">тык</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay">
+        <div class="photo-modal">
+            <h2 class="modal-title">выбери то чо хоч павтаритьь</h2>
+            <div class="photo-grid" id="photoGrid"></div>
+            <button class="btn btn-yes modal-btn" id="confirmBtn">гатова</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="viewerOverlay">
+        <div class="photo-viewer">
+            <button class="viewer-close" id="viewerClose">×</button>
+            <button class="viewer-nav viewer-prev" id="viewerPrev">‹</button>
+            <button class="viewer-nav viewer-next" id="viewerNext">›</button>
+            <img class="viewer-image" id="viewerImage" src="" alt="">
+            <div class="viewer-info">
+                <button class="btn btn-yes viewer-select-btn" id="viewerSelectBtn">выбраттт</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="overlay" id="finalOverlay">
+        <div class="final-modal">
+            <div class="final-content">
+                <div class="hearts-animation">❤️</div>
+                <h2 class="final-title">уряя</h2>
+                <p class="final-text">чорт я жду оч сильна етат день</p>
+                <p class="final-text">будет многа рамантики любви ураа день вместее</p>
+                <p class="final-text highlight">я тебя оч сильно люблю!!</p>
+                <div class="final-hearts">ЦЕЛУЮ</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
